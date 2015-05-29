@@ -9,7 +9,7 @@ Navigate to the _Maker.js_ root folder, and enter:
 
 `npm install`
 
-This will get Gulp and other build dependencies.
+This will get [Gulp](http://gulpjs.com/) and other build dependencies.
 
 ### Build
 
