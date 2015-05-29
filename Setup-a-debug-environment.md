@@ -9,7 +9,7 @@ BEFORE cloning the repo, follow these steps:
 3. Select **HTML Application with TypeScript**, choose a location then click **OK**.
 4. In the Solution Explorer, delete the files: app.css, app.ts, and index.html.
 5. _Now_ you may clone the repo. Open a git shell and navigate to the location of this VS project.
-6. In git shell, enter `git clone https://github.com/Microsoft/Maker.js.git`
+6. In git shell, enter `git clone https://github.com/Microsoft/Maker.js.git` (or the url of your fork)
 7. In Visual Studio's Solution Explorer, click the icon that says **Show All Files**.
 8. Right-click on the _Maker.js_ folder and select **Include In Project**.
 9. Click the **Show All Files** icon again to stop showing all files.
