@@ -9,4 +9,13 @@ BEFORE cloning the repo, follow these steps:
 3. Select **HTML Application with TypeScript**, choose a location then click **OK**.
 4. In the Solution Explorer, delete the files: app.css, app.ts, and index.html.
 5. _Now_ you may clone the repo. Open a git shell and navigate to the location of this VS project.
-5. 
+6. In git shell, enter `git clone https://github.com/Microsoft/Maker.js.git`
+7. In Visual Studio's Solution Explorer, click the icon that says **Show All Files**.
+8. Right-click on the _Maker.js_ folder and select **Include In Project**.
+9. Click the **Show All Files** icon again to stop showing all files.
+10. Expand the _Maker.js/debug_ folder,right click on _maker.html_, and select **Set As Start Page**.
+11. **Press F5** to build and run the project. You should see a functional test page.
+12. In Visual Studio Solution Explorer, open _Maker.js/src/svg.ts_ and set a breakpoint.
+13. Refresh the browser to make sure you hit the breakpoint.
+
+Happy debugging!
