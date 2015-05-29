@@ -18,6 +18,6 @@ BEFORE cloning the repo, follow these steps:
 12. In Visual Studio Solution Explorer, open _Maker.js/src/svg.ts_ and set a breakpoint.
 13. Refresh the browser to make sure you hit the breakpoint.
 
-Note: with this scenario, you will not need to build every time you make a code change and save it. Visual Studio does a background compile for you. Just save your .ts file and refresh your browser.
+Note: with this scenario, you will not need to build every time you make a code change. Visual Studio does a background compile for you. Just save your .ts file and refresh your browser.
 
 Happy debugging!
