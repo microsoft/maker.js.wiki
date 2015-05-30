@@ -1,3 +1,5 @@
+_NOTE: property names are case-sensitive._
+
 ## Point
 `{ x: number, y: number }`
 #### example:
