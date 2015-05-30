@@ -45,6 +45,7 @@ Models may optionally contain these properties:
 * models: Array of Models
 * units: string
 
+The type property is currently not used, but it might be helpful for your own annotation to know where a model came from.
 The units property need not be specified, or it can be one of these values:
 * "mm" for millimeter
 * "cm" for centimeter
