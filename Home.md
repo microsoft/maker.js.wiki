@@ -20,15 +20,15 @@ Paths must contain these properties at a minimum:
 ### Line path
 `{ type: "line", id: string, origin: Point, end: Point }`
 #### example: 
-`var myLine = { type: "line", id: "myLine1", origin: { x: 0, y: 0 }, end: { x: 42, y: 99 } };`
+`var myLine = {type:"line", id:"myLine1", origin:{x:0, y:0}, end:{x:42, y:99}};`
 
 ### Circle path
 `{ type: "circle", id: string, origin: Point, radius: number }`
 #### example: 
-`var myCircle = { type: "circle", id: "myCircle1", origin: { x: 0, y: 0 }, radius: 13 };`
+`var myCircle = {type:"circle", id:"myCircle1", origin:{x:0, y:0}, radius:13};`
 
 ### Arc path
 `{ type: "arc", id: string, origin: Point, radius: number, startAngle: number, endAngle: number }`
 #### example: 
-`var myArc = { type: "arc", id: "myArc1", origin: { x: 0, y: 0 }, radius: 4.2, startAngle: 45, endAngle: 135 };`
+`var myArc = {type:"arc", id:"myArc1", origin:{x:0, y:0}, radius:4.2, startAngle:45, endAngle:135};`
 
