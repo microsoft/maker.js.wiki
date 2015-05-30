@@ -38,7 +38,7 @@ Models may optionally contain these properties:
 * units: string
 * notes: string
 
-The type property is currently not used, but it might be helpful for your own annotation to know where a model came from. The notes property also is a place for your own annotations on a model instance.
+The type property is for Model creators to specify where their model came from. The notes property also is a place for Model consumers to add their own annotations on a Model instance.
 The units property need not be specified, or it can be one of these values:
 * "mm" for millimeter
 * "cm" for centimeter
