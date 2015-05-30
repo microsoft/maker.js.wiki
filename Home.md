@@ -6,7 +6,7 @@ There is no contiguity between paths. Even when contained within a model, Paths 
 
 As a designer, you may use other's Models in your design. Or you may publish your own designs as Models for others to use. Packaging and publishing are handled either by script tags in the browser or via require in Node.js, (depending on your environment) and are beyond the scope of this library.
 
-POJO's: Plain old JavaScript objects are used to design your model. To make this work, these plain objects must conform to a [schema](API (Schema)). Other than this, programmer may use whichever technique they prefer for object creation.
+POJO's: Plain old JavaScript objects are used to design your model. To make this work, these plain objects must conform to a [schema](API (Schema)). Other than this, the programmer may use whichever technique they prefer for object creation.
 
 Since these designs are made of JavaScript objects, they can be parametric and have a dynamic nature instead of mere static drawings.
 
