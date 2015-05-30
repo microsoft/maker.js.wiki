@@ -31,11 +31,12 @@ Models require only an id property.
 * id: string
 
 Models may optionally contain these properties:
-* type: string
 * origin: Point
+* type: string
 * paths: Array of Paths
 * models: Array of Models
 * units: string
+* notes: string
 
 The type property is currently not used, but it might be helpful for your own annotation to know where a model came from.
 The units property need not be specified, or it can be one of these values:
