@@ -4,4 +4,4 @@ Maker.js lets you design shapes with JavaScript code. These shapes have only out
 
 There is no concept of contiguity between paths.
 
-POJO's: Plain old JavaScript objects are used to design your model. To make this work, these plain objects must conform to a [schema](API Schema).
+POJO's: Plain old JavaScript objects are used to design your model. To make this work, these plain objects must conform to a [schema]((API Schema)).
