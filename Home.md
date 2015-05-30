@@ -8,5 +8,5 @@ As a designer, you may use other's Models in your design. Or you may publish you
 
 POJO's: Plain old JavaScript objects are used to design your model. To make this work, these plain objects must conform to a [schema](API (Schema)). Other than this, the programmer may use whichever technique they prefer for object creation.
 
-Since these designs are made of JavaScript objects, they can be parametric instead of being merely static drawings.
+Since your designs are made of JavaScript objects, they can be parametric instead of being merely static drawings.
 
