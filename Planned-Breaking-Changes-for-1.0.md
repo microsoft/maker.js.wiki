@@ -1,4 +1,4 @@
-* Remove exporter.Exporter class (use model.walk instead)
+* Remove exporter.Exporter class (use model.walk instead) and related interfaces
 * Remove model.findLoops()
 * Remove model.detachLoops() - use detachChain()
 * Remove model.walkPaths()
